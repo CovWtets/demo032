@@ -1,0 +1,31 @@
+FOTOS: Unsplash (https://unsplash.com/license). Gefunden am 12.12.2026 über die Unsplash-Suche mit Filter „Free“.
+Lizenz der einzelnen Fotos nicht automatisch geprüft: vor einer Veröffentlichung jede Fotoseite öffnen und prüfen,
+dass dort „Free to use under the Unsplash License“ steht (kein Unsplash+). g-deck.jpg stand in einem Block „Sponsored images“ → besonders prüfen.
+Quelle jeweils https://images.unsplash.com/photo-<ID>
+
+hero.jpg / hero-m.jpg 1760574152812-446463182358  Jazmin Wong           (Haus im spanischen Stil mit Wüstengarten)
+design.jpg            1688066461701-c44f58dd8c32  James A. Molnar       (Kakteen-/Sukkulentengarten)
+concrete.jpg          1694885143361-0214e13387f5  Brian Wangenheim      (Betonterrasse, Steinbeet, Rasen)
+patio.jpg             1780838446281-9394772d07a8  Sergej                (runde Pflasterterrasse mit Mauer)
+fire.jpg              1757851704368-3ae8d337943d  Clay Banks            (Adirondack-Stühle um Feuerstelle)
+walls.jpg             1780658309630-af036c67efd5  Milan Trninic         (Gabionenmauer)
+fence.jpg             1769831190663-95fe8454d8c9  QY Liu                (Holzzaun mit Tor)
+band.jpg              1641652800027-f06a8db92648  Michael Hutchinson    (Wasserspiel aus Mauer)
+g-deck.jpg            1722881445875-bdd5f4d9e6fa  Proper Construction   (Garten mit Deck und Zaun) – Sponsored-Block!
+g-steps.jpg           1761637823407-ef47925c2714  Sergej                (geschwungene Pflasterfläche, Steinstufen)
+g-night.jpg           1778278553366-14ac787838d1  Katie Mont            (Terrasse mit Lichterkette)
+g-concrete.jpg        1792628953670-e9e307fa546d  Josh Lemmon           (Betonterrasse, Rasen, Holzzaun)
+g-stone.jpg           1761637823587-1e81a9c63ee2  Sergej                (Natursteinmauer)
+
+Übernommen aus anderen Demos (dort geprüft/dokumentiert):
+turf.jpg    = cutline-turf/residential.jpg        Salvo Media LLC  unsplash.com/photos/ylzGfY-xzBY
+kitchen.jpg = properties-by-design/kitchen.jpg   1600585152220-90363fe7e115
+bath.jpg    = properties-by-design/bath.jpg      1584622650111-993a426fbf0a
+adu.jpg     = properties-by-design/adu.jpg       1600047509807-ba8f99d2cdde
+remodel.jpg = properties-by-design/remodel.jpg   1600607687939-ce8a6c25118c
+floors.jpg  = aa-custom-floors/residential.jpg   1697462247834-7d55761daea3  Clay Banks
+
+Hinweis: Stockfotos, keine Arbeiten der Firma. Für die echte Seite durch deren eigene Projektfotos (Instagram) ersetzen (mit Zustimmung).
+Texte: aus der Originalseite danielsaffordable.com (12.12.2026) übernommen bzw. neu formuliert; Leistungsbeschreibungen von mir (Original hat keine).
+Firmenname durch „Company“ ersetzt, E-Mail als Platzhalter info@company.com. Keine Kundenstimmen (Original hat keine).
+Schrift: Barlow Condensed / Inter (SIL OFL), lokal in fonts/.
